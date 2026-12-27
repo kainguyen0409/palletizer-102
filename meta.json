@@ -10,7 +10,7 @@
   ],
 
   "visibility": "private",
-  "url": "",
+  "url": "https://github.com/kainguyen0409/palletizer-102",
   "description": "A generic service that picks, places, and packs boxes on a pallet.",
   "markdown_link": "README.md",
   "entrypoint": "dist/main",
